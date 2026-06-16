@@ -1,0 +1,44 @@
+python
+javascript
+typescript
+java
+react
+node.js
+express
+django
+flask
+fastapi
+aws
+azure
+docker
+kubernetes
+sql
+postgresql
+mysql
+mongodb
+machine learning
+deep learning
+tensorflow
+pytorch
+pandas
+numpy
+data engineering
+spark
+kafka
+airflow
+git
+agile
+scrum
+html
+css
+tailwind
+rest api
+graphql
+linux
+cybersecurity
+tableau
+power bi
+excel
+communication
+leadership
+problem solving

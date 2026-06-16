@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign in | Recruit Roots</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="auth-wrap">
+    <div class="card auth-card">
+      <div style="text-align:center;margin-bottom:24px">
+        <div class="logo-block" style="margin:0 auto 12px">Recruit<br>Roots</div>
+        <h1>Welcome back</h1>
+      </div>
+      <div id="error" class="error-box hidden"></div>
+      <form id="loginForm">
+        <label class="label">Email</label>
+        <input class="input" type="email" id="email" required />
+        <label class="label mt-2">Password</label>
+        <input class="input" type="password" id="password" required />
+        <button type="submit" class="btn-gold" style="width:100%;margin-top:24px">Sign in</button>
+      </form>
+      <p style="text-align:center;margin-top:20px;font-size:14px;color:var(--muted)">
+        No account? <a href="/register">Register</a>
+      </p>
+      <p style="text-align:center;margin-top:12px"><a href="/" style="font-size:12px;color:var(--muted)">← Home</a></p>
+    </div>
+  </div>
+  <script src="/static/js/api.js"></script>
+  <script>
+    document.getElementById('loginForm').onsubmit = async (e) => {
+      e.preventDefault();
+      const err = document.getElementById('error');
+      err.classList.add('hidden');
+      try {
+        const data = await AuthAPI.login({
+          email: document.getElementById('email').value,
+          password: document.getElementById('password').value,
+        });
+        setToken(data.token);
+        setUser(data.user);
+        window.location.href = '/app';
+      } catch (ex) {
+        err.textContent = ex.message;
+        err.classList.remove('hidden');
+      }
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+{
+  "users": [
+    {
+      "id": "5cb6589c-5f08-46ef-9395-a7c7b785ce49",
+      "name": "Chaitanya Kharpate",
+      "email": "chaitnyakharpatemb74@gmail.com",
+      "password": "$2b$12$0QCjjjnHQFsWVT4Ztx.dGOSLs/EqVf.ueoyiH/cs77lQ2Y/YXwiHG",
+      "role": "user",
+      "profileScore": 42,
+      "createdAt": "2026-06-03T06:24:44.193967Z"
+    },
+    {
+      "id": "d158da0b-93f5-4a33-9bdb-62bedae1a2f1",
+      "name": "CSK",
+      "email": "kharpatevijaya@gmail.com",
+      "password": "$2b$12$zkvmYBUZjd5IkFdrf6nOLOuFEOfD6qH9Z1y0LQpLaKzyr727J2F5.",
+      "role": "user",
+      "profileScore": 53,
+      "createdAt": "2026-06-10T04:35:02.539646Z"
+    }
+  ],
+  "resumes": [
+    {
+      "id": "d651eec7-2bdb-427a-8ea3-890c32c4cde2",
+      "userId": "5cb6589c-5f08-46ef-9395-a7c7b785ce49",
+      "fileName": "internship.pdf",
+      "filePath": "C:\\Users\\chait\\Downloads\\INTERNSHIP\\recruit-roots\\python-app\\uploads\\1780448115.900754-internship.pdf",
+      "extractedText": "cd  c:\\Users\\chait\\Downloads\\INTERNSHIP\\recruit-roots\\python-app  pip  install  -r  requirements.txt  python  ml/train_model.py  python  app.py   \n\ud83d\udcd8  Recruit  Roots  AI  Career  Platform  \u2014  Daily  Project  Diary  \nDuration:  20  May  2026  \u2013  20  June  2026  (Weekdays  Only)  \nDate  Work  Done  \n20/05/26  Started  project  planning  and  understood  requirements  of  Resume  Analyzer,  Job  Tracker,  and  Chatbot.  Finalized  tech  stack  (Flask,  HTML/CSS/JS,  ML  model).  \n21/05/26  Designed  system  architecture  and  modules.  Created  folder  structure  and  initialized  Flask  project  with  basic  routing.  \n22/05/26  Built  basic  frontend  pages  (index,  login,  register).  Implemented  simple  navigation  and  layout  design.  \n25/05/26  Developed  user  authentication  system  (registration  &  login).  Integrated  password  hashing  and  JWT  token  generation.  \n26/05/26  Implemented  JSON  database  structure  and  CRUD  operations.  Tested  user  data  storage  and  retrieval.  \n27/05/26  Created  dashboard  UI  layout  with  sidebar  navigation.  Connected  frontend  with  backend  APIs.  \n28/05/26  Started  Resume  Analyzer  module.  Implemented  PDF  upload  functionality  and  file  handling.  \n29/05/26  Integrated  PDF  text  extraction  using  PyPDF.  Cleaned  and  processed  extracted  resume  text.  \n01/06/26  Designed  feature  extraction  logic  (keywords,  sections,  length,  metrics).  Prepared  input  features  for  ML  model.  \n02/06/26  Developed  and  trained  Random  Forest  ATS  scoring  model  using  synthetic  data.  Saved  trained  model  using  joblib.  \n03/06/26  Integrated  ML  model  into  backend.  Generated  ATS  score  and  displayed  results  on  frontend.  \n04/06/26  Implemented  keyword  matching  and  missing  skills  detection.  Added  suggestions  and  feedback  sections.  \n05/06/26  Added  job  description  comparison  feature.  Calculated  similarity  score  and  blended  ATS  score.  \n08/06/26  Started  Job  Application  Tracker  module.  Designed  application  schema  and  API  endpoints.  \n09/06/26  Built  UI  for  adding  and  viewing  job  applications.  Implemented  status  tracking  system.  \n10/06/26  Added  update  and  delete  functionality  for  applications.  Improved  UI  with  cards  and  filters.  \n11/06/26  Implemented  analytics  dashboard  (total  applications,  success  rate,  status  breakdown).  \n12/06/26  Added  calendar/interview  date  feature.  Prepared  logic  for  reminders  (basic  implementation).  \n15/06/26  Developed  rule-based  AI  Career  Chatbot.  Added  predefined  responses  for  career  queries.  \n16/06/26  Integrated  chatbot  UI  into  dashboard.  Enabled  chat  history  storage  and  display.  \n17/06/26  Improved  UI/UX  (dark  theme,  gold  accents,  responsiveness).  Enhanced  overall  design  consistency.  \n18/06/26  Performed  testing  and  debugging  across  all  modules.  Fixed  API  issues  and  improved  performance.  \n19/06/26  Final  integration  of  all  modules.  Verified  end-to-end  functionality  of  platform.  \n20/06/26  Prepared  project  documentation,  screenshots,  and  final  presentation.  Completed  project  submission.",
+      "atsScore": 57,
+      "mlScore": 57,
+      "matchedKeywords": [
+        "python",
+        "flask",
+        "html",
+        "css"
+      ],
+      "missingSkills": [
+        "javascript",
+        "typescript",
+        "java",
+        "react",
+        "node.js",
+        "express",
+        "django",
+        "fastapi",
+        "aws",
+        "azure",
+        "docker",
+        "kubernetes",
+        "sql",
+        "postgresql",
+        "mysql"
+      ],
+      "suggestions": [
+        "Add or emphasize: javascript, typescript, java, react, node.js, express, django, fastapi.",
+        "Use standard headings: Summary, Skills, Experience, Education, Projects.",
+        "Export as text-selectable PDF (not image-only scans)."
+      ],
+      "sectionFeedback": {
+        "skills": "Add a dedicated Skills section with 8\u201312 technical keywords.",
+        "experience": "Add Experience with company, role, dates, and impact bullets.",
+        "projects": "Projects section found. Highlight tech stack per project."
+      },
+      "comparisonScore": null,
+      "mlSource": "RandomForestRegressor",
+      "createdAt": "2026-06-03T06:25:15.915529Z"
+    },
+    {
+      "id": "e20a08cd-88d7-42ba-bd4a-4b5c7c0f5899",
+      "userId": "5cb6589c-5f08-46ef-9395-a7c7b785ce49",
+      "fileName": "internship.pdf",
+      "filePath": "C:\\Users\\chait\\Downloads\\INTERNSHIP\\recruit-roots\\python-app\\uploads\\1780448115.908388-internship.pdf",
+      "extractedText": "cd  c:\\Users\\chait\\Downloads\\INTERNSHIP\\recruit-roots\\python-app  pip  install  -r  requirements.txt  python  ml/train_model.py  python  app.py   \n\ud83d\udcd8  Recruit  Roots  AI  Career  Platform  \u2014  Daily  Project  Diary  \nDuration:  20  May  2026  \u2013  20  June  2026  (Weekdays  Only)  \nDate  Work  Done  \n20/05/26  Started  project  planning  and  understood  requirements  of  Resume  Analyzer,  Job  Tracker,  and  Chatbot.  Finalized  tech  stack  (Flask,  HTML/CSS/JS,  ML  model).  \n21/05/26  Designed  system  architecture  and  modules.  Created  folder  structure  and  initialized  Flask  project  with  basic  routing.  \n22/05/26  Built  basic  frontend  pages  (index,  login,  register).  Implemented  simple  navigation  and  layout  design.  \n25/05/26  Developed  user  authentication  system  (registration  &  login).  Integrated  password  hashing  and  JWT  token  generation.  \n26/05/26  Implemented  JSON  database  structure  and  CRUD  operations.  Tested  user  data  storage  and  retrieval.  \n27/05/26  Created  dashboard  UI  layout  with  sidebar  navigation.  Connected  frontend  with  backend  APIs.  \n28/05/26  Started  Resume  Analyzer  module.  Implemented  PDF  upload  functionality  and  file  handling.  \n29/05/26  Integrated  PDF  text  extraction  using  PyPDF.  Cleaned  and  processed  extracted  resume  text.  \n01/06/26  Designed  feature  extraction  logic  (keywords,  sections,  length,  metrics).  Prepared  input  features  for  ML  model.  \n02/06/26  Developed  and  trained  Random  Forest  ATS  scoring  model  using  synthetic  data.  Saved  trained  model  using  joblib.  \n03/06/26  Integrated  ML  model  into  backend.  Generated  ATS  score  and  displayed  results  on  frontend.  \n04/06/26  Implemented  keyword  matching  and  missing  skills  detection.  Added  suggestions  and  feedback  sections.  \n05/06/26  Added  job  description  comparison  feature.  Calculated  similarity  score  and  blended  ATS  score.  \n08/06/26  Started  Job  Application  Tracker  module.  Designed  application  schema  and  API  endpoints.  \n09/06/26  Built  UI  for  adding  and  viewing  job  applications.  Implemented  status  tracking  system.  \n10/06/26  Added  update  and  delete  functionality  for  applications.  Improved  UI  with  cards  and  filters.  \n11/06/26  Implemented  analytics  dashboard  (total  applications,  success  rate,  status  breakdown).  \n12/06/26  Added  calendar/interview  date  feature.  Prepared  logic  for  reminders  (basic  implementation).  \n15/06/26  Developed  rule-based  AI  Career  Chatbot.  Added  predefined  responses  for  career  queries.  \n16/06/26  Integrated  chatbot  UI  into  dashboard.  Enabled  chat  history  storage  and  display.  \n17/06/26  Improved  UI/UX  (dark  theme,  gold  accents,  responsiveness).  Enhanced  overall  design  consistency.  \n18/06/26  Performed  testing  and  debugging  across  all  modules.  Fixed  API  issues  and  improved  performance.  \n19/06/26  Final  integration  of  all  modules.  Verified  end-to-end  functionality  of  platform.  \n20/06/26  Prepared  project  documentation,  screenshots,  and  final  presentation.  Completed  project  submission.",
+      "atsScore": 57,
+      "mlScore": 57,
+      "matchedKeywords": [
+        "python",
+        "flask",
+        "html",
+        "css"
+      ],
+      "missingSkills": [
+        "javascript",
+        "typescript",
+        "java",
+        "react",
+        "node.js",
+        "express",
+        "django",
+        "fastapi",
+        "aws",
+        "azure",
+        "docker",
+        "kubernetes",
+        "sql",
+        "postgresql",
+        "mysql"
+      ],
+      "suggestions": [
+        "Add or emphasize: javascript, typescript, java, react, node.js, express, django, fastapi.",
+        "Use standard headings: Summary, Skills, Experience, Education, Projects.",
+        "Export as text-selectable PDF (not image-only scans)."
+      ],
+      "sectionFeedback": {
+        "skills": "Add a dedicated Skills section with 8\u201312 technical keywords.",
+        "experience": "Add Experience with company, role, dates, and impact bullets.",
+        "projects": "Projects section found. Highlight tech stack per project."
+      },
+      "comparisonScore": null,
+      "mlSource": "RandomForestRegressor",
+      "createdAt": "2026-06-03T06:25:15.918606Z"
+    },
+    {
+      "id": "fc98d851-3180-49d9-9f30-83f5855855dc",
+      "userId": "d158da0b-93f5-4a33-9bdb-62bedae1a2f1",
+      "fileName": "Chaitanya.Kharpate's Resume-hackerresume.pdf",
+      "filePath": "C:\\Users\\chait\\Downloads\\INTERNSHIP\\recruit-roots\\python-app\\uploads\\1781046396.492459-Chaitanya.Kharpate's Resume-hackerresume.pdf",
+      "extractedText": "Chaitanya Kharpate\nchaitnyakharpatemb74@gmail.com | +91 9112622404\nLinkedin | GitHub\nEducation\nSymbiosis Institite of T echnology Nagpur,Maharashtra\nComputer Science and Engineering B.Tech July 2023 - June 2027\nCGPA: 6.9\nExperience\nAgnirva | F ull Stack Bengluru,India | June 2025 - June 2025\nBuilt responsive full-stack web applications using HTML, CSS, JavaScript, integrating REST APIs and\nasynchronous data handling to deliver dynamic, user-friendly features.\nFollowed Agile development practices, applied UI/UX principles, and used Git GitHub for version\ncontrol,\ncollaboration, and iterative code improvements.\nSkills\nProgramming Languages: C, Python, Java, Sql, Html, Css\nLibraries/Frameworks: React.js, Node.js, Panda, Numpy\nTools / Platforms: Git, Github, VS Code, MS Excel, Power Bi\nDatabases: SQL\nProjects / Open-Source\nDesigning an Admin Dashboard for Community F antasy Sports Applications Using React.js and\nV arious APIs\nBuilt an Admin Dashboard for a Community Fantasy Sports app using React.js\nIntegrated REST APIs for real-time sports data and user management\nImplemented secure admin authentication and role-based access\nDesigned responsive UI with reusable React components\nV oice Emotion Recognition Using MFCC and Machine Learning\nDeveloped a Voice Emotion Recognition system using MFCC feature extraction\nTrained and evaluated machine learning models to classify human emotions from speech\nPreprocessed audio data (noise removal, normalization, segmentation) for better accuracy\nAchieved reliable emotion prediction through model tuning and performance analysis\nEDU-TRACK: AN AI-INTEGRA TED ACADEMIC PERFORMANCE MANAGEMENT\nSYSTEM\nDeveloped EDU-TRACK, an AI-integrated academic performance management system\nImplemented student performance tracking and analytics using machine learning insights\nAutomated attendance, grading, and progress monitoring for improved academic evaluation\nDesigned a user-friendly dashboard for students and faculty decision-making\nCertifications\n\u0088 1)Network Automation with Red Hat Ansible Automation Platform (DO457 - RHA) - Ver. 2.3 - RedHat.\n\u0088 2)Frontend for Java Full Stack Development - infoysis springboard.\n\u0088 3)Database and SQL - infoysis springboard.\n\u0088 4)Introduction to Python Programming (AD141) - RedHat.\n\u0088 5)Introduction to Python Programming (AD141) - RedHat.",
+      "atsScore": 84,
+      "mlScore": 84,
+      "matchedKeywords": [
+        "python",
+        "javascript",
+        "java",
+        "react",
+        "node.js",
+        "sql",
+        "machine learning",
+        "numpy",
+        "git",
+        "agile",
+        "html",
+        "css",
+        "rest api",
+        "power bi",
+        "excel"
+      ],
+      "missingSkills": [
+        "typescript",
+        "express",
+        "django",
+        "flask",
+        "fastapi",
+        "aws",
+        "azure",
+        "docker",
+        "kubernetes",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "deep learning",
+        "tensorflow",
+        "pytorch"
+      ],
+      "suggestions": [
+        "Add or emphasize: typescript, express, django, flask, fastapi, aws, azure, docker.",
+        "Use standard headings: Summary, Skills, Experience, Education, Projects.",
+        "Export as text-selectable PDF (not image-only scans)."
+      ],
+      "sectionFeedback": {
+        "skills": "Strong skills section with relevant keywords.",
+        "experience": "Experience section detected. Add quantified achievements (%, metrics).",
+        "projects": "Projects section found. Highlight tech stack per project."
+      },
+      "comparisonScore": null,
+      "mlSource": "RandomForestRegressor",
+      "createdAt": "2026-06-10T04:36:36.533253Z"
+    },
+    {
+      "id": "6802e742-790e-478b-9533-cacdce8e8958",
+      "userId": "d158da0b-93f5-4a33-9bdb-62bedae1a2f1",
+      "fileName": "Chaitanya.Kharpate's Resume-hackerresume.pdf",
+      "filePath": "C:\\Users\\chait\\Downloads\\INTERNSHIP\\recruit-roots\\python-app\\uploads\\1781046396.652364-Chaitanya.Kharpate's Resume-hackerresume.pdf",
+      "extractedText": "Chaitanya Kharpate\nchaitnyakharpatemb74@gmail.com | +91 9112622404\nLinkedin | GitHub\nEducation\nSymbiosis Institite of T echnology Nagpur,Maharashtra\nComputer Science and Engineering B.Tech July 2023 - June 2027\nCGPA: 6.9\nExperience\nAgnirva | F ull Stack Bengluru,India | June 2025 - June 2025\nBuilt responsive full-stack web applications using HTML, CSS, JavaScript, integrating REST APIs and\nasynchronous data handling to deliver dynamic, user-friendly features.\nFollowed Agile development practices, applied UI/UX principles, and used Git GitHub for version\ncontrol,\ncollaboration, and iterative code improvements.\nSkills\nProgramming Languages: C, Python, Java, Sql, Html, Css\nLibraries/Frameworks: React.js, Node.js, Panda, Numpy\nTools / Platforms: Git, Github, VS Code, MS Excel, Power Bi\nDatabases: SQL\nProjects / Open-Source\nDesigning an Admin Dashboard for Community F antasy Sports Applications Using React.js and\nV arious APIs\nBuilt an Admin Dashboard for a Community Fantasy Sports app using React.js\nIntegrated REST APIs for real-time sports data and user management\nImplemented secure admin authentication and role-based access\nDesigned responsive UI with reusable React components\nV oice Emotion Recognition Using MFCC and Machine Learning\nDeveloped a Voice Emotion Recognition system using MFCC feature extraction\nTrained and evaluated machine learning models to classify human emotions from speech\nPreprocessed audio data (noise removal, normalization, segmentation) for better accuracy\nAchieved reliable emotion prediction through model tuning and performance analysis\nEDU-TRACK: AN AI-INTEGRA TED ACADEMIC PERFORMANCE MANAGEMENT\nSYSTEM\nDeveloped EDU-TRACK, an AI-integrated academic performance management system\nImplemented student performance tracking and analytics using machine learning insights\nAutomated attendance, grading, and progress monitoring for improved academic evaluation\nDesigned a user-friendly dashboard for students and faculty decision-making\nCertifications\n\u0088 1)Network Automation with Red Hat Ansible Automation Platform (DO457 - RHA) - Ver. 2.3 - RedHat.\n\u0088 2)Frontend for Java Full Stack Development - infoysis springboard.\n\u0088 3)Database and SQL - infoysis springboard.\n\u0088 4)Introduction to Python Programming (AD141) - RedHat.\n\u0088 5)Introduction to Python Programming (AD141) - RedHat.",
+      "atsScore": 84,
+      "mlScore": 84,
+      "matchedKeywords": [
+        "python",
+        "javascript",
+        "java",
+        "react",
+        "node.js",
+        "sql",
+        "machine learning",
+        "numpy",
+        "git",
+        "agile",
+        "html",
+        "css",
+        "rest api",
+        "power bi",
+        "excel"
+      ],
+      "missingSkills": [
+        "typescript",
+        "express",
+        "django",
+        "flask",
+        "fastapi",
+        "aws",
+        "azure",
+        "docker",
+        "kubernetes",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "deep learning",
+        "tensorflow",
+        "pytorch"
+      ],
+      "suggestions": [
+        "Add or emphasize: typescript, express, django, flask, fastapi, aws, azure, docker.",
+        "Use standard headings: Summary, Skills, Experience, Education, Projects.",
+        "Export as text-selectable PDF (not image-only scans)."
+      ],
+      "sectionFeedback": {
+        "skills": "Strong skills section with relevant keywords.",
+        "experience": "Experience section detected. Add quantified achievements (%, metrics).",
+        "projects": "Projects section found. Highlight tech stack per project."
+      },
+      "comparisonScore": null,
+      "mlSource": "RandomForestRegressor",
+      "createdAt": "2026-06-10T04:36:36.744906Z"
+    }
+  ],
+  "applications": [],
+  "chatMessages": [
+    {
+      "id": "083d43f4-b301-402e-bbb0-1fff88979728",
+      "userId": "5cb6589c-5f08-46ef-9395-a7c7b785ce49",
+      "role": "user",
+      "content": "hi",
+      "createdAt": "2026-06-03T06:26:10.409964Z"
+    },
+    {
+      "id": "9be4a239-23e8-4775-9df6-ca4964e5730c",
+      "userId": "5cb6589c-5f08-46ef-9395-a7c7b785ce49",
+      "role": "assistant",
+      "content": "I'm your **Recruit Roots Career Coach**.\n\nAsk: *What skills for Data Engineer?* or *How to improve my resume?*",
+      "createdAt": "2026-06-03T06:26:10.417286Z"
+    },
+    {
+      "id": "d3df1fca-748d-4927-85b5-be1eafa86258",
+      "userId": "5cb6589c-5f08-46ef-9395-a7c7b785ce49",
+      "role": "user",
+      "content": "What skills are needed for Data Engineer?",
+      "createdAt": "2026-06-03T06:26:14.672323Z"
+    },
+    {
+      "id": "f529fed8-95bb-4ba4-8a6e-a4b0739b4a57",
+      "userId": "5cb6589c-5f08-46ef-9395-a7c7b785ce49",
+      "role": "assistant",
+      "content": "**Career path: Data Engineer**\n\n**Skills:** Python \u2192 SQL \u2192 Spark \u2192 Airflow \u2192 AWS \u2192 ETL \u2192 Kafka\n\n**Roadmap:** SQL & Python \u2192 Cloud storage \u2192 Airflow ETL \u2192 Spark at scale\n\n**Resources:**\n\u2022 Coursera Data Engineering\n\u2022 AWS Training\n\u2022 Apache Airflow Docs",
+      "createdAt": "2026-06-03T06:26:14.675900Z"
+    }
+  ]
+}

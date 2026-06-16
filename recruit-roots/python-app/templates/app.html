@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Recruit Roots</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div style="padding:16px;border-bottom:1px solid var(--border)">
+        <div class="logo-block">Recruit<br>Roots</div>
+      </div>
+      <nav>
+        <button class="nav-item active" data-page="dashboard" onclick="showPage('dashboard');loadDashboard()">📊 Dashboard</button>
+        <button class="nav-item" data-page="resume" onclick="showPage('resume')">📄 Resume Analyzer (ML)</button>
+        <button class="nav-item" data-page="jobs" onclick="showPage('jobs');loadJobs()">💼 Job Tracker</button>
+        <button class="nav-item" data-page="chat" onclick="showPage('chat');loadChat()">🤖 AI Chatbot</button>
+        <button class="nav-item hidden" id="navAdmin" data-page="admin" onclick="showPage('admin');loadAdmin()">🛡 Admin</button>
+      </nav>
+      <div style="padding:16px;border-top:1px solid var(--border);font-size:12px">
+        <p id="userName" style="font-weight:600"></p>
+        <p id="userEmail" style="color:var(--muted)"></p>
+        <p style="color:var(--gold);margin-top:8px">Profile: <span id="profileScore">0</span>/100</p>
+        <button class="btn-outline" style="width:100%;margin-top:12px;font-size:12px" onclick="logout()">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <!-- Dashboard -->
+      <section id="page-dashboard" class="page active">
+        <h1>Welcome, <span id="dashName"></span></h1>
+        <p style="color:var(--muted)">Python ML · JSON storage · Full career platform</p>
+        <div class="stat-grid" id="dashStats"></div>
+        <div class="card mt-3">
+          <h3>Application status</h3>
+          <div id="statusChart" style="margin-top:16px"></div>
+        </div>
+      </section>
+
+      <!-- Resume ML -->
+      <section id="page-resume" class="page">
+        <h1>Resume Analyzer <span style="font-size:14px;color:var(--gold)">(scikit-learn ML)</span></h1>
+        <p style="color:var(--muted)">Upload PDF — ML model predicts ATS score + keyword analysis</p>
+        <div class="grid-2 mt-3">
+          <div class="card">
+            <div class="drop-zone" id="dropZone">
+              <p>📎 Drop PDF here or click to upload</p>
+              <p style="font-size:12px;color:var(--muted);margin-top:8px" id="fileName">No file selected</p>
+              <input type="file" id="pdfInput" accept=".pdf" class="hidden" />
+            </div>
+            <label class="label mt-2">Job description (optional)</label>
+            <textarea class="input" id="jobDesc" rows="4" placeholder="Paste job description for comparison..."></textarea>
+            <button class="btn-gold mt-2" style="width:100%" id="analyzeBtn">Analyze with ML Model</button>
+            <p id="resumeError" class="error-box hidden mt-2"></p>
+          </div>
+          <div class="card" id="resumeResult">
+            <p style="color:var(--muted);text-align:center;padding:40px">Upload resume to see ML results</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Jobs -->
+      <section id="page-jobs" class="page">
+        <div class="flex" style="justify-content:space-between;align-items:center">
+          <div>
+            <h1>Job Application Tracker</h1>
+            <p style="color:var(--muted)">Track applications, status, notes, deadlines</p>
+          </div>
+          <button class="btn-gold" onclick="toggleJobForm()">+ Add Application</button>
+        </div>
+        <div class="card mt-2 hidden" id="jobForm">
+          <h3>New application</h3>
+          <div class="grid-2 mt-2">
+            <div><label class="label">Company *</label><input class="input" id="jCompany" /></div>
+            <div><label class="label">Role *</label><input class="input" id="jRole" /></div>
+            <div><label class="label">Status</label>
+              <select class="input" id="jStatus">
+                <option>Applied</option><option>Interview</option><option>Rejected</option><option>Offer</option>
+              </select>
+            </div>
+            <div><label class="label">Interview date</label><input class="input" type="datetime-local" id="jInterview" /></div>
+          </div>
+          <label class="label mt-2">Notes</label>
+          <textarea class="input" id="jNotes" rows="2"></textarea>
+          <button class="btn-gold mt-2" onclick="saveJob()">Save</button>
+        </div>
+        <div id="jobsList" class="mt-3"></div>
+      </section>
+
+      <!-- Chat -->
+      <section id="page-chat" class="page">
+        <h1>AI Career Guidance</h1>
+        <p style="color:var(--muted)">Ask about skills, resume, interviews</p>
+        <div class="card mt-3">
+          <div class="chat-box" id="chatBox"></div>
+          <div class="flex">
+            <input class="input" id="chatInput" placeholder="e.g. What skills for Data Engineer?" style="flex:1" />
+            <button class="btn-gold" onclick="sendChat()">Send</button>
+            <button class="btn-outline" onclick="clearChat()">Clear</button>
+          </div>
+          <div class="flex mt-2" id="chatSuggestions"></div>
+        </div>
+      </section>
+
+      <!-- Admin -->
+      <section id="page-admin" class="page">
+        <h1>Admin Panel</h1>
+        <div class="stat-grid" id="adminStats"></div>
+        <div class="card mt-3 table-wrap">
+          <table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Score</th></tr></thead>
+          <tbody id="adminUsers"></tbody></table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
